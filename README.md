@@ -52,13 +52,4 @@ A aplicação é dividida em 4 módulos principais:
 - HTML5  
 - CSS3  
 - JavaScript (Vanilla ES2022)  
-- GitHub Pages  
-
-📌 **Arquitetura:**
-- 100% front-end (sem backend)  
-- Execução direta no navegador  
-- Sem frameworks ou dependências pesadas  
-
----
-
-## 📂 Estrutura do projeto
+- GitHub Pages 
